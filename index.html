@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Ticket Reservation</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #004080;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: #0059b3 3px solid;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #003366;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 5px 20px;
+        }
+
+        nav a:hover {
+            background: #0059b3;
+        }
+
+        .main-content {
+            padding: 20px;
+            background: #fff;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .main-content h2 {
+            color: #004080;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #004080;
+            color: #fff;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .gallery {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .gallery img {
+            width: 30%;
+            margin: 1%;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to Bus Ticket Reservation</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="book.html">Book Ticket</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="container">
+        <div class="main-content">
+            <h2>Travel Made Easy!</h2>
+            <p>Book your bus tickets from the comfort of your home. Safe, affordable, and convenient travel at your
+                fingertips.</p>
+            <a href="book.html" class="btn">Book Now</a>
+            <hr style="margin: 20px 0;">
+            <h2>Available Buses</h2>
+            <table>
+                <tr>
+                    <th>Bus Name</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Time</th>
+                    <th>Fare</th>
+                </tr>
+                <tr>
+                    <td>Express Line</td>
+                    <td>Chennai</td>
+                    <td>Coimbatore</td>
+                    <td>06:00 AM</td>
+                    <td>₹500</td>
+                </tr>
+                <tr>
+                    <td>Super Travel</td>
+                    <td>Madurai</td>
+                    <td>Trichy</td>
+                    <td>08:00 AM</td>
+                    <td>₹350</td>
+                </tr>
+            </table>
+            <div class="gallery">
+                <h2>Our Travel Moments</h2>
+                <img src="b1.jpeg" alt="Bus 1">
+                <img src="b2.jpeg" alt="Bus 2">
+                <img src="b3.jpeg" alt="Bus 3">
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p>© 2025 Bus Ticket Reservation Co.</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Ticket</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        header {
+            background: #004080;
+            color: #ffffff;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: #0059b3 3px solid;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #003366;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            padding: 5px 20px;
+        }
+
+        nav a:hover {
+            background: #0059b3;
+        }
+
+        .main-content {
+            padding: 20px;
+            background: #ffffff;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .main-content h2 {
+            color: #004080;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        form input,
+        form select {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            box-sizing: border-box;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #004080;
+            color: #ffffff;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Book Your Ticket</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="book.html">Book Ticket</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+    <div class="container">
+        <div class="main-content">
+            <h2>Reserve Your Tickets</h2>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" required>
+
+                <label for="from">From:</label>
+                <input type="text" id="from" required>
+
+                <label for="to">To:</label>
+                <input type="text" id="to" required>
+
+                <label for="date">Date:</label>
+                <input type="date" id="date" required>
+
+                <label for="bus">Select Bus:</label>
+                <select id="bus">
+                    <option>-- Select a Bus --</option>
+                    <option>Express Line</option>
+                    <option>Super Travel</option>
+                </select>
+
+                <button type="submit" class="btn">Submit Reservation</button>
+            </form>
+            <a href="index.html" style="display: block; margin-top: 20px;">← Back to Home</a>
+        </div>
+    </div>
+    <footer>
+        <p>© 2025 Bus Ticket Reservation Co.</p>
+    </footer>
+</body>
+
+</html>
